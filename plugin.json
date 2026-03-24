@@ -1,0 +1,8 @@
+{
+  "name": "uptime",
+  "version": "1.0.0",
+  "description": "Shows system uptime",
+  "entry": "uptime.sh",
+  "cache_ttl": "5m",
+  "interpreter": "sh"
+}
